@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Smart Blood Donation System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="auth-page">
+        <div class="auth-card">
+            <div class="logo-area">🩸</div>
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Sign in to your account</p>
+
+            <div id="alertContainer"></div>
+
+            <form action="LoginServlet" method="POST" onsubmit="return validateLogin()">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px;">
+                    Sign In
+                </button>
+            </form>
+
+            <p style="text-align:center;margin-top:24px;color:var(--text-light);">
+                Don't have an account? <a href="register.html" style="font-weight:600;">Register here</a>
+            </p>
+            <p style="text-align:center;margin-top:12px;">
+                <a href="index.html" style="color:var(--text-light);font-size:0.85rem;">← Back to Home</a>
+            </p>
+        </div>
+    </div>
+    <script src="js/validation.js"></script>
+</body>
+</html>
